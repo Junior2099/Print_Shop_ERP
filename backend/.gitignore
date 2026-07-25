@@ -1,0 +1,18 @@
+# Maven build output
+target/
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Application runtime uploads/backups
+uploads/
+backups/
+*.log
